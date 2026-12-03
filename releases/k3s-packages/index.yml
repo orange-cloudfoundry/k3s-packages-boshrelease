@@ -29,6 +29,8 @@ builds:
     version: 1.27.14+k3s1
   953b9076-64e8-47ba-747a-020f687eed30:
     version: 1.36.1+k3s1
+  9df3ed66-6741-4689-4fa8-30216a5f1f96:
+    version: 1.36.7+k3s1
   a624b0da-ee7c-48d3-531f-91afcd52c827:
     version: 1.24.17+k3s1
   a9f98a64-0e4b-404e-5fc6-dd4dabdef4cc:
