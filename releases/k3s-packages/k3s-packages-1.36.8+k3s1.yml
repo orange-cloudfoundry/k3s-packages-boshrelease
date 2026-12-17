@@ -1,0 +1,28 @@
+name: k3s-packages
+version: 1.36.8+k3s1
+commit_hash: cfdc8a9
+uncommitted_changes: true
+jobs:
+- name: k3s-packages
+  version: 7f83fc5d18ece0c37ad93bd5e7748024dea8621370a746caeeb409c8a7849ef4
+  fingerprint: 7f83fc5d18ece0c37ad93bd5e7748024dea8621370a746caeeb409c8a7849ef4
+  sha1: sha256:d57714f4b385da24f2b5867bbcf64e578c8c49c913d6e5299465428b68305306
+  packages:
+  - k3s
+  - k3s-images
+packages:
+- name: k3s
+  version: aa65fe4b0937f398012e5a478a629bd15b5c18a66ee44c6a3ae68d6c38cddae6
+  fingerprint: aa65fe4b0937f398012e5a478a629bd15b5c18a66ee44c6a3ae68d6c38cddae6
+  sha1: sha256:b66e360150c6481c41e339358dc035190de706bfb82b349fea63435fc5f2b8fa
+  dependencies: []
+- name: k3s-images
+  version: 24e48a621d5044c98011b38003b603141079ac9783a56ecb6205c686d39fd897
+  fingerprint: 24e48a621d5044c98011b38003b603141079ac9783a56ecb6205c686d39fd897
+  sha1: sha256:42caac2f5a1e8af9ee948e9cb692e9f78c7ed1d0f12782eb25f17a063460b5f2
+  dependencies: []
+license:
+  version: cf0ca1fe65dee9607c7bb9460a3f20835e582cbb7f5b2c3625fba2e21d7e91b9
+  fingerprint: cf0ca1fe65dee9607c7bb9460a3f20835e582cbb7f5b2c3625fba2e21d7e91b9
+  sha1: sha256:d548654c52c6aadc88a1cf194e1424f88a2595e1c13d764b918be201e258bf4f
+no_compression: false
