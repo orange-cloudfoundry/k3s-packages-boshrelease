@@ -1,8 +1,8 @@
 k3s-images/k3s-airgap-images-amd64.tar.gz:
-  size: 184760403
-  object_id: 1b9f5666-120a-4605-5537-a64b6b0e8a3e
-  sha: sha256:7a25a3f87681cc4571dd510c8a8dfba7e201e679c62acbf0fb327a2dce66722f
+  size: 194249795
+  object_id: bd34c508-8865-4dd1-66ca-0c15f53b331a
+  sha: sha256:cba23713d03ceaeed30442563791b3273b13cdc86680580676a7bf27ea0217d0
 k3s/k3s:
-  size: 79499426
-  object_id: c8f98dac-e3bd-4849-5da3-8c540fca7802
-  sha: sha256:4fb5ac92de0e3a374e84120d2b4b593aa70e2b48a15a5f75fe5b609bf056122f
+  size: 79188130
+  object_id: e0818557-3df6-4468-56d2-fda247b42d82
+  sha: sha256:6f549a6b19f92a3626de9490ac63ae5286504e42de05aca58de85a7d95ac0ae8
